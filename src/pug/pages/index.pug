@@ -8,30 +8,32 @@ block init
 
 block hero
   section.hero
-    .hero__bg
-      +picture(
-        heroItem.name,
-        heroItem.ext,
-        heroItem.alt,
-        heroItem.size,
-        heroItem.isLazy
-      )(class="hero__bg-img")
-    video.hero__video(
-      src="https://www.pexels.com/ru-ru/video/2909914/"
-      autoplay
-      loop
-      muted
-      playsinline
-    )
     .wrapper.hero__wrapper
-      h1.title.hero__title #[span.hero__accent Enjoy] premium coffee at our charming cafe
-      p.hero__text With its inviting atmosphere and delicious coffee options, the Coffee House Resource is a popular destination for coffee lovers and those seeking a warm and inviting space to enjoy their favorite beverage.
+      .hero__inner
+        .hero__bg
+          +picture(
+            heroItem.name,
+            heroItem.ext,
+            heroItem.alt,
+            heroItem.size,
+            heroItem.isLazy
+          )(class="hero__bg-img")
+          video.hero__video(
+            src="/public/video/hero-video-2.mp4"
+            autoplay
+            loop
+            muted
+            playsinline
+          )
+        .hero__content
+          h1.title.hero__title #[span.hero__accent Enjoy] premium coffee at our charming cafe
+          p.hero__text With its inviting atmosphere and delicious coffee options, the Coffee House Resource is a popular destination for coffee lovers and those seeking a warm and inviting space to enjoy their favorite beverage.
 block content
   main(class=`main-${currentPage}`)
     section.slider-favorite(id="favorite-coffee")
       .wrapper.slider-favorite__wrapper
         .slider-favorite__conteiner.slider
-          h2.slider__subtitle Choose your #[span.slider__subtitle-accent favorite] coffee
+          h2.slider__subtitle Choose your #[span.slider__subtitle--accent favorite] coffee
           .slider__window
             ul.slider__list
               each slide in sliderItems

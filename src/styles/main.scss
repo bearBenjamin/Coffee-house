@@ -4,5 +4,20 @@
 @use "global/global";
 @use "global/visually-hidden";
 
-@use "blocks/header";
-@use "blocks/footer";
+@use "blocks/wrapper";
+@use "blocks/title";
+@use "blocks/subtitle";
+@use "blocks/main-header";
+@use "blocks/main-nav";
+@use "blocks/theme-switch";
+@use "blocks/burger";
+@use "blocks/hero";
+@use "blocks/main-home";
+@use "blocks/main-menu";
+@use "blocks/slider-favorite";
+@use "blocks/menu";
+@use "blocks/slider";
+@use "blocks/about";
+@use "blocks/mobile";
+@use "blocks/main-footer";
+@use "blocks/modal";

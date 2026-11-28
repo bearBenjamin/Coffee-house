@@ -1,0 +1,30 @@
+.burger {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--background-container);
+  border-radius: 50%;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.burger__line{
+  width: 16px;
+  height: 1.5px;
+  display: block;
+  background-color: var(--text-primary);
+  border-radius: 2px;
+  transition: transform 0.3s ease;
+}
+
+.burger--active .burger__line--one {
+  transform: translateY(3.75px) rotate(45deg);
+}
+
+.burger--active .burger__line--two {
+  transform: translateY(-3.75px) rotate(-45deg);
+}

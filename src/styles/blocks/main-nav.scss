@@ -1,0 +1,28 @@
+@use "../global/mixins" as *;
+
+.main-nav {
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 125%;
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.main-nav__logo-link {
+  display: block;
+  cursor: pointer;
+}
+
+.main-nav__logo-image {
+  display: block;
+  width: 100px;
+  height: 60px;
+}
+
+.main-nav__list {
+  display: none;
+}
+
+// .main-nav__list-item {}
+
+// .main-nav__list-link {}

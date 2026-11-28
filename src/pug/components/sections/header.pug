@@ -12,14 +12,9 @@ header.main-header
     nav.main-header__nav.main-nav
       if currentPage === 'home'
         span.main-nav__logo-link
-          img.main-nav__logo-image(
-            src="/src/assets/icons/logo.svg"
-            width="100"
-            height="60"
-            alt="Логотип кофейни"
-          )
+          include /components/logo/logo.pug
       else
-        a.main-nam__logo-link(href="index.html")
+        a.main-nav__logo-link(href="index.html")
           img.main-nav__logo-image(
             src="/src/assets/icons/logo.svg"
             width="100"
@@ -27,19 +22,21 @@ header.main-header
             alt="Логотип кофейни"
          )
       +navigationMenu(menuItems)
-    button.main-header__theme-switch.theme-switch(
+    button.theme-switch(
       type="button"
       aria-label="Включить темную тему"
       aria-pressed="false"
     )
+      span.theme-switch__sun-conteiner
+      span.theme-switch__moon-conteiner
     button.main-header__burger.burger(type="button")
-      span.visually-hidden.burger-text Открыть меню
-      span.burger-line.burger-line-one
-      span.burger-line.burger-line-two
+      span.visually-hidden.burger__text Открыть меню
+      span.burger__line.burger__line--one
+      span.burger__line.burger__line--two
     if currentPage === 'menu'
-      span.header__menu-link.header__menu-link--active
+      span.main-header__menu-link.main-header__menu-link--active
         | Menu
     else
-      a.header__menu-link(href="menu.html")
+      a.main-header__menu-link(href="menu.html")
         | Menu
   block hero
