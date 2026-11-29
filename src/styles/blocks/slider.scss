@@ -1,34 +1,112 @@
-// .slider{}
+.slider{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
 
-// .slider__subtitle{}
+.slider__subtitle {
+  margin-bottom: 40px;
+}
 
-// .slider__subtitle--accent{}
+.slider__subtitle--accent{
+  font-style: italic;
+  color: var(--text-accent);
+}
 
-// .slider__window{}
+.slider__window {
+  margin-bottom: 44px;
+  width: 100%;
+  overflow: hidden;
+}
 
-// .slider__list{}
+.slider__list{
+  margin: 0;
+  padding: 0;
+  list-style: none;
 
-// .slider__item{}
+  display: flex;
 
-// .slider__item-container{}
+  transition: transform 0.5s ease;
+}
 
-// .slider__item-title{}
+.slider__item {
+  width: 100%;
+  flex-shrink: 0;
 
-// .slider__item-text{}
+  text-align: center;
+  color: var(--text-primary);
+}
 
-// .slider__item-price{}
+.slider__item-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 16px;
+}
 
-// .slider__pagination-conteiner{}
+.slider__image {
+  margin-bottom: 4px;
+  display: block;
+  width: 348px;
+  height: auto;
+}
 
-// .slider__pagination-list{}
+.slider__item-title{
+  margin: 0;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: var(--fs-h3);
+  line-height: var(--lh-h3);
+}
+
+.slider__item-text {
+  margin: 0;
+}
+
+.slider__item-price {
+  margin: 0;
+  font-weight: 600;
+  font-size: var(--fs-h3);
+  line-height: var(--lh-h3);
+}
+
+.slider__pagination-conteiner {
+  width: 144px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slider__paginations-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  display: flex;
+  gap: 12px;
+}
 
 // .slider__pagination-item{}
 
-// .slider__pagination-btn{}
+.slider__paginations-btn {
+  padding: 0;
+  margin: 0;
+  border: none;
+  display: block;
+  width: 44px;
+  height: 4px;
+  border-radius: 100px;
+  background-color: var(--border-primary);
+}
 
-// .slider__pagination-btn--current{}
+.slider__paginations-btn--current {
+  background-color: var(--background-container);
+}
 
-// .slider__btn-toggle-conteiner{}
+.slider__btn-toggle-conteiner{
+  display: none;
+}
 
 // .slider__btn{}
 
