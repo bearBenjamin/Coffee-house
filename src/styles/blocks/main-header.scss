@@ -27,8 +27,12 @@
   left: 32px;
   z-index: 3;
 
-  padding: 20px 78px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 200px;
+  min-height: 64px;
+  padding: 20px;
   border-radius: 100px;
 
   color: var(--text-primary);
@@ -36,6 +40,11 @@
   text-align: center;
   color: var(--text-primary);
   background-color: var(--background-page);
+}
+
+.main-header__menu-link-text {
+  display: block;
+  transition: transform 0.5s ease;
 }
 
 .main-header__menu-link--active {
@@ -46,15 +55,31 @@
   content: '';
   position: absolute;
   display: block;
-  top: 22px;
+  top: 50%;
   left: 116px;
   width: 20px;
   height: 20px;
+  background-color: var(--text-primary);
 
-  background-image: url("../../assets/icons/coffee-cup.svg");
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: 20px 20px;
+  mask-image: url("../../assets/icons/coffee-cup.svg");
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
 
   opacity: 0;
+  transform: translateY(-50%) translateX(-8px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.main-header__menu-link:hover {
+  background-color: var(--background-btn-menu);
+}
+
+.main-header__menu-link:hover .main-header__menu-link-text {
+  transform: translateX(-14px);
+}
+
+.main-header__menu-link:hover::before {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
 }
