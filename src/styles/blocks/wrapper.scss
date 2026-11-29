@@ -1,0 +1,23 @@
+@use "../global/mixins" as *;
+
+.wrapper {
+  width: 100%;
+  min-width: 380px;
+  margin: 0 auto;
+  padding-left: 16px;
+  padding-right: 16px;
+
+  @include tablet {
+    width: 768px;
+    margin: 0 auto;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  @include desktop {
+    width: 1440px;
+    margin: 0 auto;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}

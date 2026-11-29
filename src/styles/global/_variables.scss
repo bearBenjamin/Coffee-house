@@ -3,8 +3,6 @@ $desktop-width: 1440px;
 $mobile-width: 380px;
 
 :root {
-  --font-primary: "Inter", "Arial", sans-serif;
-
   // Font family
   --font-primary: "Inter", "Arial", sans-serif;
 
@@ -46,9 +44,19 @@ $mobile-width: 380px;
   --text-accent: #b0907a;
 
   // Background
-  --bg-page: #e1d4c9;
-  --bg-container: #665f55;
-  --bg-overlay: rgb(64 63 61 / 0.8);
+  --background-page: #e1d4c9;
+  --background-btn-sun: #e1d4c9;
+  --background-btn-sun-container: var(--background-accent);
+  --hover-sun: #b0907a;
+  --background-btn-moon: #403f3d;
+  --background-btn-moon-container: var(--text-inverse);
+  --hover-moon: #665f55;
+  --background-btn-menu: #e1d4c9;
+  --background-accent: #b0907a;
+  --background-container: #665f55;
+  --background-overlay: rgba(64, 63, 61, 0.8);
+  --background-modal: #e1d4c9;
+  --background-modal-control: #665f55;
 
   // Border
   --border-primary: #c1b6ad;
@@ -62,9 +70,18 @@ $mobile-width: 380px;
   --text-accent: #b0907a;
 
   // Background
-  --bg-page: #292826;
-  --bg-container: #403f3d;
-  --bg-overlay: rgb(41 40 38 / 0.8);
+  --background-page: #292826;
+  --background-btn-sun: var(--text-primary);
+  --hover-sun: #403f3d;
+  --background-btn-moon: var(--text-primary);
+  --background-btn-moon-container: var(--text-accent);
+  --hover-moon: var(--text-accent);
+  --background-btn-menu: #403f3d;
+  --background-accent: #292826;
+  --background-container: #403f3d;
+  --background-overlay: rgba(41, 40, 38, 0.8);
+  --background-modal: var(--background-container);
+  --background-modal-control: var(--background-page);
 
   // Border
   --border-primary: #665f55;
