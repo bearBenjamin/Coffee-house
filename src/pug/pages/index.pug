@@ -61,13 +61,13 @@ block content
               span.visually-hidden Показать следующий слайд
     section.about(id='about')
       .wrapper.about__wrapper
-        h2.visualy-hidden About
+        h2.visually-hidden About
         p.about__text Resource is #[span.about__accent the perfect and cozy place] where you can enjoy a variety of hot beverages, relax, catch up with friends, or get some work done.
         ul.about__gallery
           each image in aboutPictures
             li.about__item
               .about__item-container
-                +picture(image.name, image.ext, image.alt, image.sizes)
+                +picture(image.name, image.ext, image.alt, image.sizes)(class='about__img')
     section.mobile(id='mobile')
       .wrapper.mobile__wrapper
         h2.subtitle.mobile__title #[span.mobile__accent Download] our app to start ordering
