@@ -1,25 +1,131 @@
-// .main-footer{}
+.main-footer {
+  color: var(--text-inverse);
+  background-color: var(--background-page);
+}
 
-// .main-footer__wrapper{}
+.main-footer__inner {
+  padding: 60px 16px;
+  width: 348px;
+  max-width: 1360px;
+  border-radius: 40px;
+  background-color: var(--background-container);
+}
 
-// .main-footer__title{}
+.main-footer__title {
+  margin: 0 0 40px;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 125%;
+}
 
-// .main-footer__social-list{}
+.main-footer__accent {
+  font-style: italic;
+  color: var(--text-accent);
+}
 
-// .main-footer__social-item{}
+.main-footer__social-list {
+  margin: 0 0 40px;
+  padding: 0;
+  list-style: none;
 
-// .main-footer__social-link{}
+  display: flex;
+  gap: 12px;
+}
 
-// .main-footer__title-contact{}
+.main-footer__social-item {
+  border-radius: 50%;
+  border: 1px solid var(--border-primary);
+}
 
-// .main-footer__contact-list{}
+.main-footer__social-link {
+  display: block;
+  padding: 18px 18px;
+  width: 60px;
+  height: 60px;
 
-// .main-footer__contact-item{}
+  background-color: var(--text-inverse);
 
-// .main-footer__link{}
+  mask-position: center;
+  mask-size: 24px 24px;
+  mask-repeat: no-repeat;
+}
 
-// .main-footer__map-coordinats{}
+.main-footer__social-link--twiter {
+   mask-image: url("../../assets/icons/twitter.svg");
+}
 
-// .main-footer__tel{}
+.main-footer__social-link--instagram {
+  mask-image: url("../../assets/icons/instagram.svg");
+}
 
-// .main-footer__time{}
+.main-footer__social-link--facebook {
+  mask-image: url("../../assets/icons/facebook.svg");
+}
+
+.main-footer__social-item:hover {
+  background-color: var(--border-primary);
+}
+
+.main-footer__social-link:hover {
+  background-color: var(--text-primary);;
+}
+
+.main-footer__title-contact {
+  margin: 0 0 40px;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 125%;
+  color: var(--text-inverse);
+}
+
+.main-footer__contact-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-footer__contact-item:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.main-footer__link {
+  position: relative;
+  padding: 0 0 4px 28px;
+  display: inline-block;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
+  border-bottom: 1px solid transparent;
+  color: var(--text-inverse);
+
+  transition: border-color 0.3s ease;
+}
+
+.main-footer__link::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+
+  background-position: center;
+  background-size: 20px 20px;
+  background-repeat: no-repeat;
+}
+
+.main-footer__map-coordinats::before {
+  background-image: url("../../assets/icons/pin-alt.svg");
+}
+
+.main-footer__tel::before {
+  background-image: url("../../assets/icons/phone.svg");
+}
+
+.main-footer__time::before {
+  background-image: url("../../assets/icons/clock.svg");
+}
+
+a.main-footer__link:hover {
+  border-bottom-color: var(--text-inverse);
+}
