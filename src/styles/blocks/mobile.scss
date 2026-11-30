@@ -1,23 +1,113 @@
-// .mobile{}
+.mobile {
+  margin-bottom: 100px;
+  color: var(--text-primary);
+  background-color: var(--background-page);
+}
 
-// .mobile__wrapper{}
+.mobile__wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
 
-// .mobile__title{}
+.mobile__title{
+  margin: 0;
+  text-align: left;
+}
 
-// .mobile__accent{}
+.mobile__accent {
+  font-style: italic;
+  color: var(--text-accent);
+}
 
-// .mobile__text{}
+.mobile__text {
+  margin: 0;
+}
 
-// .mobile__list{}
+.mobile__list{
+  margin: 0;
+  padding: 0;
+  list-style: none;
 
-// .mobile__item{}
+  display: flex;
+  width: 100%;
+  max-width: 200px;
+  flex-direction: column;
+  gap: 20px;
+}
 
-// .mobile__item{}
+.mobile__item {
+  width: 100%;
+  max-width: 200px;
+}
 
-// .mobile__link{}
+.mobile__link {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 12px 58px 12px 63px;
+  color: var(--text-primary);
+  border: 1px solid var(--background-container);
+  border-radius: 100px;
+}
 
-// .mobile__link-innert{}
+.mobile__link-innert {
+  text-align: center;
+}
 
-// .mobile__link-text{}
+.mobile__link--app-store::before,
+.mobile__link--google-play::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 18px;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
 
-// .mobile__link-title{}
+  background-color: var(--text-primary);
+  mask-position: center;
+  mask-size: 36px 36px;
+  mask-repeat: no-repeat;
+}
+
+.mobile__link--app-store::before {
+  mask-image: url("../../assets/icons/apply.svg");
+}
+
+.mobile__link--google-play::before {
+  mask-image: url("../../assets/icons/google.svg");
+}
+
+.mobile__link:hover {
+  color: var(--text-inverse);
+  background-color: var(--text-primary);
+}
+
+html[data-theme="dark"] .mobile__link:hover {
+  background-color: var(--background-container);
+}
+
+.mobile__link:hover.mobile__link--app-store::before,
+.mobile__link:hover.mobile__link--google-play::before {
+  background-color: var(--text-inverse);
+}
+
+.mobile__link-text {
+  margin: 0;
+  font-weight: 600;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-caption);
+  text-align: left;
+}
+
+.mobile__link-title {
+  margin: 0;
+  font-weight: 600;
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+}
+
+.mobile__img {
+  display: block;
+}
