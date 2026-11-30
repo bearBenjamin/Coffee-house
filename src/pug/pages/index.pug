@@ -70,19 +70,21 @@ block content
                 +picture(image.name, image.ext, image.alt, image.sizes)(class='about__img')
     section.mobile(id='mobile')
       .wrapper.mobile__wrapper
-        h2.subtitle.mobile__title #[span.mobile__accent Download] our app to start ordering
+        h2.subtitle.mobile__title #[span.mobile__accent Download] our app to&nbsp;start ordering
         p.mobile__text Download the Resource app today and experience the comfort of ordering your favorite coffee from wherever you are
         ul.mobile__list
           li.mobile__item
-            a.mobile__link(href="#")
-              .mobile__link-innert
+            a.mobile__link.mobile__link--app-store(href="#")
+              .mobile__link-innert.mobile__link-innert--app-store
                 p.mobile__link-text Available on the
-                h3.mobile__link-title App Store
+                h3.mobile__link-title App&nbsp;Store
           li.mobile__item
-            a.mobile__link(href="#")
+            a.mobile__link.mobile__link--google-play(href="#")
               .mobile__link-innert
                 p.mobile__link-text Available on
-                h3.mobile__link-title Google Play
+                h3.mobile__link-title Google&nbsp;Play
+        .mobile__img-container
+          +picture('mobile/mobile-screens', 'png', 'Мобильные телефоны', [630, 630])(class='mobile__img')
 
 
 
