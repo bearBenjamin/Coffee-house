@@ -15,12 +15,7 @@ header.main-header
           include /components/logo/logo.pug
       else
         a.main-nav__logo-link(href="index.html")
-          img.main-nav__logo-image(
-            src="/src/assets/icons/logo.svg"
-            width="100"
-            height="60"
-            alt="Логотип кофейни"
-         )
+          include /components/logo/logo.pug
       +navigationMenu(menuItems)
     button.theme-switch(
       type="button"
