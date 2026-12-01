@@ -1,1 +1,15 @@
-// .title {}
+.title {
+  margin: 0 0 40px;
+  padding: 0 20px;
+  font-weight: 600;
+  font-size: var(--fs-h2);
+  line-height: var(--lh-h2);
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.title--accent {
+  font-style: italic;
+  color: var(--text-accent);
+}
+

@@ -11,7 +11,7 @@ block content
   main(class=`main-${currentPage}`)
     section.menu
       .wrapper.menu__wrapper
-        h1.menu__title.title Behind each of our cups hides an #[span.menu__accent amazing surprise]
+        h1.menu__title.title Behind each of our cups hides an #[span.title--accent amazing surprise]
         ul.menu__list-btn
           li.menu__item
             button.menu__btn.menu__btn--current.menu__btn--coffee(type="button") Coffee
@@ -27,10 +27,12 @@ block content
           each item in menuCoffeDefolts
             li.menu__card
               .menu__card-container
-                +picture(item.name, item.ext, item.alt, item.size)
-                h3.menu__card-title= item.title
-                p.menu__card-description= item.description
-                p.menu__card-price= item.price
+                .menu__card-img-wrapper
+                  +picture(item.name, item.ext, item.alt, item.size)(class="menu__card-img")
+                .menu__card-content-wrapper
+                  h3.menu__card-title= item.title
+                  p.menu__card-description= item.description
+                  p.menu__card-price= item.price
         button.menu__reffresh(type="button")
           span.visually-hidden Кнопка обновить меню
 block templates
