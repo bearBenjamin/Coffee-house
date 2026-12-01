@@ -12,9 +12,11 @@ header.main-header
     nav.main-header__nav.main-nav
       if currentPage === 'home'
         span.main-nav__logo-link
+          span.visually-hidden Логотип кофейни
           include /components/logo/logo.pug
       else
         a.main-nav__logo-link(href="index.html")
+          span.visually-hidden Логотип кофейни
           include /components/logo/logo.pug
       +navigationMenu(menuItems)
     button.theme-switch(
