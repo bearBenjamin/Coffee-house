@@ -1,33 +1,40 @@
-// .modal{}
+.dialog {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
 
-// .modal__container{}
+.dialog::backdrop {
+  background-color: var(--background-overlay);
+}
 
-// .modal__image-wrapper{}
+.dialog__container {
+  color: var(--text-primary);
+  background-color: var(--background-modal);
+  border-radius: 40px
+}
 
-// .modal__source-webp{}
+.dialog__image-wrapper {
+  padding: 16px;
+}
 
-// .modal__image{}
+.dialog__image {
+  display: none;
+}
 
-// .modal__content{}
+.dialog__content {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
 
-// .modal__title{}
+.dialog__title {
+  margin: 0;
+}
 
-// .modal__description{}
+.dialog__description {
+  margin: 0;
+}
 
-// .modal__group{}
-
-// .modal__label{}
-
-// .modal__options{}
-
-// .modal__sizes{}
-
-// .modal__additives{}
-
-// .modal__total-label{}
-
-// .modal__total-price{}
-
-// .modal__info{}
-
-// .modal__close{}
+// .dialog__close{}
