@@ -1,0 +1,187 @@
+.form-menu {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-menu__group {
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+
+.form-menu__label {
+  margin: 0 0 8px;
+  padding: 0;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  color: var(--text-primary);
+}
+
+.form-menu__options {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.form-menu__options-item {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
+}
+
+.form-menu__control {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.form-menu__control-mark {
+  position: relative;
+  display: inline-block;
+  padding: 11px 16px 11px 45px;
+  border: 1px solid var(--border-primary);
+  border-radius: 100px;
+
+  color: var(--text-primary);
+
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.form-menu__control-mark::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 8px;
+  transform: translateY(-50%);
+
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--border-primary);
+  transition: background-color 0.3s ease;
+}
+
+.form-menu__control-mark::after {
+  position: absolute;
+  top: 50%;
+  left: 8px;
+  width: 30px;
+  transform: translateY(-50%);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 150%;
+  text-align: center;
+  color: var(--text-primary);
+  transition: color 0.3s ease;
+}
+
+.form-menu__control-mark--s::after {
+  content: "S";
+}
+
+.form-menu__control-mark--m:after {
+  content: "M";
+}
+
+.form-menu__control-mark--l:after {
+  content: "L";
+}
+
+.form-menu__control-mark--1::after {
+  content: "1";
+}
+
+.form-menu__control-mark--2::after {
+  content: "2";
+}
+
+.form-menu__control-mark--3::after {
+  content: "3";
+}
+
+.form-menu__input-control:focus-visible + .form-menu__control-mark {
+  outline: 2px solid var(--text-accent);
+  outline-offset: 2px;
+}
+
+.form-menu__control:hover .form-menu__control-mark,
+.form-menu__input-control:checked + .form-menu__control-mark {
+  background-color: var(--background-modal-control);
+  color: var(--text-inverse);
+  border-color: var(--background-modal-control);
+
+  &::before {
+    background-color: var(--text-inverse);
+  }
+
+  // Фикс невидимой буквы внутри кружка в тёмной теме
+  &::after {
+    color: var(--background-modal-control);
+  }
+}
+
+.form-menu__total {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 125%;
+  color: var(--text-primary);
+}
+
+.form-menu__total-price {
+  text-align: right;
+}
+
+.form-menu__info {
+  position: relative;
+  margin: 0;
+  padding: 12px 0 12px 24px;
+  border-top: 1px solid var(--border-primary);
+  font-weight: 600;
+  font-size: 10px;
+  line-height: 140%;
+  color: var(--text-primary);
+}
+
+.form-menu__info::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  left: 0;
+  width: 16px;
+  height: 16px;
+
+  background-image: url("../../assets/icons/info-empty.svg");
+  background-position: center;
+  background-size: 16px 16px;
+  background-repeat: no-repeat;
+}
+
+.dialog__close {
+  padding: 19px 132px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
+  text-align: center;
+  color: var(--text-primary);
+  background-color: transparent;
+  border: 1px solid var(--border-primary);
+  border-radius: 100px;
+  cursor: pointer;
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.dialog__close:hover {
+  color: var(--text-inverse);
+  background-color: var(--background-modal-control);
+  border-color: var(--background-modal-control);
+}
