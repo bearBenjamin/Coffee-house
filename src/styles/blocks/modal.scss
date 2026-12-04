@@ -4,6 +4,10 @@
   padding: 0;
 }
 
+.dialog::backdrop {
+  background-color: var(--background-overlay);
+}
+
 .dialog__container {
   color: var(--text-primary);
   background-color: var(--background-modal);
