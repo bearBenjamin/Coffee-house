@@ -1,3 +1,5 @@
+@use "../global/variables" as *;
+
 .mobile {
   margin-bottom: 100px;
   color: var(--text-primary);
@@ -5,6 +7,16 @@
 }
 
 .mobile__wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  @media (min-width: 768px) {
+    gap: 100px;
+  }
+}
+
+.mobile__inner {
   display: flex;
   flex-direction: column;
   gap: 40px;
@@ -34,6 +46,10 @@
   max-width: 200px;
   flex-direction: column;
   gap: 20px;
+
+  @media (min-width: $tablet-width) {
+    flex-direction: row;
+  }
 }
 
 .mobile__item {
@@ -109,5 +125,6 @@ html[data-theme="dark"] .mobile__link:hover {
 }
 
 .mobile__img {
+  margin: 0 auto;
   display: block;
 }

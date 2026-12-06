@@ -3,21 +3,9 @@
 .wrapper {
   width: 100%;
   min-width: 380px;
+  max-width: 1440px;
   margin: 0 auto;
-  padding-left: 16px;
-  padding-right: 16px;
-
-  @include tablet {
-    width: 768px;
-    margin: 0 auto;
-    padding-left: 40px;
-    padding-right: 40px;
-  }
-
-  @include desktop {
-    width: 1440px;
-    margin: 0 auto;
-    padding-left: 40px;
-    padding-right: 40px;
-  }
+  padding-inline: clamp(16px, calc(16px + 24 * (100vw - 380px) / 388), 40px);
+  padding-bottom: 40px;
 }
+
