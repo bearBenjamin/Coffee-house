@@ -165,23 +165,3 @@
   background-size: 16px 16px;
   background-repeat: no-repeat;
 }
-
-.dialog__close {
-  padding: 19px 132px;
-  font-weight: 600;
-  font-size: 16px;
-  line-height: 150%;
-  text-align: center;
-  color: var(--text-primary);
-  background-color: transparent;
-  border: 1px solid var(--border-primary);
-  border-radius: 100px;
-  cursor: pointer;
-  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
-}
-
-.dialog__close:hover {
-  color: var(--text-inverse);
-  background-color: var(--background-modal-control);
-  border-color: var(--background-modal-control);
-}

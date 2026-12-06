@@ -38,60 +38,61 @@ block content
 block modal
   dialog.dialog#product-dialog(closedby='any')
     .dialog__container
-      .dialog__image-wrapper
-        picture
-          source(type="image/webp" srcset="")
-          img.dialog__image(src="" srcset="" width="310" height="310" alt="")
+      .dialog__wrapper
+        .dialog__image-wrapper
+          picture
+            source(type="image/webp" srcset="/src/assets/images/coffee/coffee-1@1x.webp 1x, /src/assets/images/coffee/coffee-1@2x.webp 2x")
+            img.dialog__image(src="/src/assets/images/coffee/coffee-1@1x.jpg" srcset="/src/assets/images/coffee/coffee-1@2x.jpg 2x" width="340" height="340" alt="")
         .dialog__content
           h2.dialog__title Irish coffee
           p.dialog__description Fragrant black coffee with Jameson Irish whiskey and whipped milk
-        .dialog__form-wrapper
-          form.dialog__form.form-menu(action="#" method="get" id="form-orde")
-            fieldset.form-menu__group
-              legend.form-menu__label Size
-              ul.form-menu__options.form__sizes
-                li.form-menu__options-item
-                  label.form-menu__control
-                    input.form-menu__input-control.visually-hidden(type="radio" name="size-group" value="200 ml" checked)
-                    span.form-menu__control-mark.form-menu__control-mark--s
-                      span.form-menu__control-label 200 ml
-                li.form-menu__options-item
-                  label.form-menu__control
-                    input.form-menu__input-control.visually-hidden(type="radio" name="size-group" value="300 ml")
-                    span.form-menu__control-mark.form-menu__control-mark--m
-                      span.form-menu__control-label 300 ml
-                li.form-menu__options-item
-                  label.form-menu__control
-                    input.form-menu__input-control.visually-hidden(type="radio" name="size-group" value="400 ml")
-                    span.form-menu__control-mark.form-menu__control-mark--l
-                      span.form-menu__control-label 400 ml
+          .dialog__form-wrapper
+            form.dialog__form.form-menu(action="#" method="get" id="form-orde")
+              fieldset.form-menu__group
+                legend.form-menu__label Size
+                ul.form-menu__options.form__sizes
+                  li.form-menu__options-item
+                    label.form-menu__control
+                      input.form-menu__input-control.visually-hidden(type="radio" name="size-group" value="200 ml" checked)
+                      span.form-menu__control-mark.form-menu__control-mark--s
+                        span.form-menu__control-label 200 ml
+                  li.form-menu__options-item
+                    label.form-menu__control
+                      input.form-menu__input-control.visually-hidden(type="radio" name="size-group" value="300 ml")
+                      span.form-menu__control-mark.form-menu__control-mark--m
+                        span.form-menu__control-label 300 ml
+                  li.form-menu__options-item
+                    label.form-menu__control
+                      input.form-menu__input-control.visually-hidden(type="radio" name="size-group" value="400 ml")
+                      span.form-menu__control-mark.form-menu__control-mark--l
+                        span.form-menu__control-label 400 ml
 
-            fieldset.form-menu__group
-              legend.form-menu__label Additives
-              ul.form-menu__options.dialog__additives
-                li.form-menu__options-item
-                  label.form-menu__control
-                    input.form-menu__input-control.visually-hidden(type="checkbox" name="sugar")
-                    span.form-menu__control-mark.form-menu__control-mark--1
-                      span.form-menu__control-label Sugar
-                li.form-menu__options-item
-                  label.form-menu__control
-                    input.form-menu__input-control.visually-hidden(type="checkbox" name="cinnamon")
-                    span.form-menu__control-mark.form-menu__control-mark--2
-                      span.form-menu__control-label Cinnamon
-                li.form-menu__options-item
-                  label.form-menu__control
-                    input.form-menu__input-control.visually-hidden(type="checkbox" name="syrup")
-                    span.form-menu__control-mark.form-menu__control-mark--3
-                      span.form-menu__control-label Syrup
+              fieldset.form-menu__group
+                legend.form-menu__label Additives
+                ul.form-menu__options.dialog__additives
+                  li.form-menu__options-item
+                    label.form-menu__control
+                      input.form-menu__input-control.visually-hidden(type="checkbox" name="sugar")
+                      span.form-menu__control-mark.form-menu__control-mark--1
+                        span.form-menu__control-label Sugar
+                  li.form-menu__options-item
+                    label.form-menu__control
+                      input.form-menu__input-control.visually-hidden(type="checkbox" name="cinnamon")
+                      span.form-menu__control-mark.form-menu__control-mark--2
+                        span.form-menu__control-label Cinnamon
+                  li.form-menu__options-item
+                    label.form-menu__control
+                      input.form-menu__input-control.visually-hidden(type="checkbox" name="syrup")
+                      span.form-menu__control-mark.form-menu__control-mark--3
+                        span.form-menu__control-label Syrup
 
-            .form-menu__total
-              span.form-menu__total-label Total:
-              span.form-menu__total-price $0.00
+              .form-menu__total
+                span.form-menu__total-label Total:
+                span.form-menu__total-price $0.00
 
-            p.form-menu__info The cost is not final. Download our mobile app to see the final price and place your order. Earn loyalty points and enjoy your favorite coffee with up to 20% discount.
+              p.form-menu__info The cost is not final. Download our mobile app to see the final price and place your order. Earn loyalty points and enjoy your favorite coffee with up to 20% discount.
 
-          button.dialog__close(type="button") Close
+            button.dialog__close(type="button") Close
 
 block templates
   template#menu-card-template
