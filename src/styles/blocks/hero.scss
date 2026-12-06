@@ -6,7 +6,7 @@
 
 .hero__inner {
   position: relative;
-  padding: 60px 16px 164px;
+  padding: 60px 16px 59px;
   border-radius: 40px;
   overflow: hidden;
 }
@@ -63,3 +63,64 @@
   line-height: var(--lh-body);
   color: var(--text-inverse);
 }
+
+.hero__menu-link{
+  // position: absolute;
+  // bottom: 60px;
+  // left: 32px;
+  // z-index: 3;
+
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  min-height: 64px;
+  padding: 20px;
+  border-radius: 100px;
+
+  color: var(--text-primary);
+  font-weight: 600;
+  text-align: center;
+  color: var(--text-primary);
+  background-color: var(--background-page);
+}
+
+.hero__menu-link-text {
+  display: inline-block;
+  transition: transform 0.5s ease;
+}
+
+.hero__menu-link::before{
+  content: '';
+  position: absolute;
+  display: block;
+  top: 50%;
+  left: 116px;
+  width: 20px;
+  height: 20px;
+  background-color: var(--text-primary);
+
+  mask-image: url("../../assets/icons/coffee-cup.svg");
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+
+  opacity: 0;
+  transform: translateY(-50%) translateX(-8px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.hero__menu-link:hover {
+  background-color: var(--background-btn-menu);
+}
+
+.hero__menu-link:hover .hero__menu-link-text {
+  transform: translateX(-14px);
+}
+
+.hero__menu-link:hover::before {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
