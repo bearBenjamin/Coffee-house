@@ -1,3 +1,5 @@
+@use "../global/variables" as *;
+
 .slider{
   display: flex;
   flex-direction: column;
@@ -14,7 +16,8 @@
 }
 
 .slider__window {
-  margin-bottom: 44px;
+  position: relative;
+  margin-bottom: 40px;
   width: 100%;
   overflow: hidden;
 }
@@ -37,18 +40,25 @@
   color: var(--text-primary);
 }
 
-.slider__item-container{
+.slider__item-container {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 348px;
   display: flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
   gap: 16px;
+
+  @media (min-width: $tablet-width) {
+    max-width: 480px;
+  }
 }
 
 .slider__image {
   margin-bottom: 4px;
   display: block;
-  width: 348px;
+  width: 100%;
   height: auto;
 }
 
@@ -104,12 +114,62 @@
   background-color: var(--background-container);
 }
 
-.slider__btn-toggle-conteiner{
+.slider__btn-toggle-conteiner {
   display: none;
+
+  @media (min-width: $tablet-width) {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
 }
 
-// .slider__btn{}
+.slider__btn {
+  @media (min-width: $tablet-width) {
+    position: relative;
+    padding: 0;
+    width: 60px;
+    height: 60px;
+    background-color: transparent;
+    border-radius: 50%;
+    border: 1px solid var(--background-container);
+    cursor: pointer;
+  }
+}
 
-// .slider__btn--prev{}
+.slider__btn--prev::before,
+.slider__btn--next::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  width: 24px;
+  height: 24px;
 
-// .slider__btn--next{}
+  background-color: var(--text-primary);
+  mask-size: 24px 24px;
+  mask-position: center;
+  mask-repeat: no-repeat;
+}
+
+.slider__btn--prev::before {
+  mask-image: url("../../assets/icons/arrow-left.svg");
+}
+
+.slider__btn--next::before {
+  mask-image: url("../../assets/icons/arrow-right.svg");
+}
+
+.slider__btn:hover {
+  background-color: var(--background-container);
+}
+
+.slider__btn:hover.slider__btn--prev::before,
+.slider__btn:hover.slider__btn--next::before {
+  background-color: var(--text-inverse);
+}

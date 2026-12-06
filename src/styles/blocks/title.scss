@@ -1,3 +1,5 @@
+@use "../global/variables" as *;
+
 .title {
   margin: 0 0 40px;
   padding: 0 20px;
@@ -6,6 +8,10 @@
   line-height: var(--lh-h2);
   text-align: center;
   color: var(--text-primary);
+
+  @media (min-width: $tablet-width) {
+    padding: 0;
+  }
 }
 
 .title--accent {

@@ -1,3 +1,5 @@
+@use "../global/variables" as *;
+
 .hero {
   margin-bottom: 100px;
   color: var(--text-primary);
@@ -9,6 +11,10 @@
   padding: 60px 16px 59px;
   border-radius: 40px;
   overflow: hidden;
+
+  @media (min-width: $tablet-width) {
+    padding: 100px 60px;
+  }
 }
 
 .hero__bg {
@@ -49,6 +55,11 @@
   line-height: var(--lh-h1);
   color: var(--text-inverse);
   text-align: left;
+
+  // @media (min-width: $tablet-width) {
+  //   font-size: 72px;
+  //   line-height: 105%;
+  // }
 }
 
 .hero__accent {
@@ -65,11 +76,6 @@
 }
 
 .hero__menu-link{
-  // position: absolute;
-  // bottom: 60px;
-  // left: 32px;
-  // z-index: 3;
-
   position: relative;
   display: flex;
   justify-content: center;

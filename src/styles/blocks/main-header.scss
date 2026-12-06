@@ -1,4 +1,5 @@
 @use "../global/mixins" as *;
+@use "../global/variables" as *;
 
 .main-header {
   position: relative;
@@ -7,12 +8,16 @@
   background-color: var(--background-page);
 }
 
-.main-header__wrapper{
+.main-header__wrapper {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
   margin-bottom: 20px;
+
+  @media (min-width: $tablet-width) {
+    gap: 24px;
+  }
 }
 
 .main-header__nav {

@@ -1,3 +1,5 @@
+@use "../global/variables" as *;
+
 .menu {
   margin-bottom: 100px;
   color: var(--text-primary);
@@ -18,6 +20,10 @@
   justify-content: center;
   flex-wrap: wrap;
   gap: 8px;
+
+  @media (min-width: $tablet-width) {
+    gap: 16px;
+  }
 }
 
 // .menu__item{}
@@ -27,6 +33,10 @@
   margin: 0;
   padding: 11px 16px 11px 46px;
 
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
   color: var(--text-primary);
   background-color: transparent;
   border: 1px solid var(--border-primary);
@@ -82,15 +92,21 @@
 
 
 .menu__list-cards {
+  width: 100%;
+  max-width: 1360px;
   margin: 0 0 40px;
   padding: 0;
   list-style: none;
 
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
 }
 
-// .menu__card{}
+.menu__card {
+  width: 100%;
+  max-width: 310px;
+  margin: 0 auto;
+}
 
 .menu__card-container {
   padding-bottom: 20px;
