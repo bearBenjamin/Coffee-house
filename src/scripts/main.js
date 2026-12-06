@@ -1,3 +1,5 @@
 const modal = document.querySelector('#product-dialog');
 
-modal.showModal();
+if (modal) {
+ modal.showModal();
+}
