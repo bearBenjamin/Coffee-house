@@ -1,3 +1,5 @@
+@use "../global/variables" as *;
+
 .about{
   margin-bottom: 100px;
   color: var(--text-primary);
@@ -12,6 +14,10 @@
   font-size: var(--fs-h2);
   line-height: var(--lh-h2);
   color: var(--text-primary);
+
+  @media (min-width: $desktop-width) {
+    word-spacing: -0.04em;
+  }
 }
 
 .about__accent {
@@ -28,10 +34,27 @@
   flex-direction: column;
   gap: 40px;
 
+  @media (min-width: $laptop-width) {
+    display: block;
+    column-count: 2;
+    column-gap: 40px;
+  }
 }
 
 .about__item {
   display: none;
+
+  @media (min-width: $laptop-width) {
+    display: block;
+    break-inside: avoid; /* запрещает разрыв карточки между колонками */
+    margin-bottom: 40px;
+  }
+}
+
+.about__item:nth-child(2n) {
+  @media (min-width: $laptop-width) {
+    margin-bottom: 0;
+  }
 }
 
 .about__item:first-child,
@@ -57,4 +80,9 @@
 
 .about__img:hover {
   transform: scale((1.11));
+}
+
+.about__item:nth-child(2) .about__item-container,
+.about__item:nth-child(3) .about__item-container {
+  height: 430px;
 }

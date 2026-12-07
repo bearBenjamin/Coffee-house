@@ -10,6 +10,10 @@
   border-radius: 50%;
   background-color: transparent;
   cursor: pointer;
+
+  @media (min-width: 1440px) {
+    display: none;
+  }
 }
 
 .burger__line{

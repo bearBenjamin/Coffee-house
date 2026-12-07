@@ -11,7 +11,18 @@
   flex-direction: column;
   gap: 40px;
 
-  @media (min-width: 768px) {
+  @media (min-width: $tablet-width) {
+    gap: 100px;
+  }
+
+  @media (min-width: $laptop-width) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  @media (min-width: $desktop-width) {
     gap: 100px;
   }
 }
@@ -20,6 +31,16 @@
   display: flex;
   flex-direction: column;
   gap: 40px;
+
+  @media (min-width: $laptop-width) {
+    flex: 1;
+    max-width: 630px;
+  }
+
+  // @media (min-width: $desktop-width) {
+  //   width: 630px;
+  //   align-self: center;
+  // }
 }
 
 .mobile__title{
@@ -124,7 +145,19 @@ html[data-theme="dark"] .mobile__link:hover {
   line-height: var(--lh-body);
 }
 
+.mobile__img-container {
+  width: 100%;
+  max-width: 630px;
+  margin: 0 auto; // центрируеm картинку на планшете (768px)
+
+  @media (min-width: $laptop-width) {
+    flex: 1;
+    margin: 0;
+  }
+}
+
 .mobile__img {
-  margin: 0 auto;
   display: block;
+  width: 100%;
+  height: auto;
 }
