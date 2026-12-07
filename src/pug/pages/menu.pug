@@ -30,7 +30,8 @@ block content
                 .menu__card-img-wrapper
                   +picture(item.name, item.ext, item.alt, item.size)(class="menu__card-img")
                 .menu__card-content-wrapper
-                  h2.menu__card-title= item.title
+                  h2.menu__card-title
+                    button.menu__card-trigger(type="button")= item.title
                   p.menu__card-description= item.description
                   p.menu__card-price= item.price
         button.menu__reffresh(type="button")

@@ -8,7 +8,13 @@
 
 // .menu__wrapper{}
 
-// .menu__title{}
+.menu__title {
+  @media (min-width: $laptop-width) {
+    margin: 0 auto 40px auto;
+    width: 100%;
+    max-width: 800px;
+  }
+}
 
 .menu__list-btn {
   margin: 0 0 40px;
@@ -94,30 +100,47 @@
 .menu__list-cards {
   width: 100%;
   max-width: 1360px;
+  max-height: 2144px;
   margin: 0 0 40px;
   padding: 0;
   list-style: none;
 
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+
+  overflow: hidden;
+
+  @media (min-width: $tablet-width) {
+    max-height: 1052px;
+  }
 }
 
 .menu__card {
   width: 100%;
   max-width: 310px;
-  margin: 0 auto;
+  display: flex;
 }
 
 .menu__card-container {
-  padding-bottom: 20px;
+  position: relative;
+  width: 100%;
+  min-height: 506px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border: 1px solid var(--border-primary);
+  border-radius: 40px;
+  cursor: pointer;
 }
 
 .menu__card-img-wrapper {
-  margin-bottom: 20px;
   width: 100%;
   aspect-ratio: 1 / 1;
   border-radius: 40px;
   overflow: hidden;
+  flex-shrink: 0;
 }
 
 .menu__card-img {
@@ -134,7 +157,10 @@
 }
 
 .menu__card-content-wrapper {
-  padding: 0 20px;
+  padding: 0 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
 }
 
 .menu__card-title {
@@ -143,6 +169,33 @@
   font-size: var(--fs-h3);
   line-height: var(--lh-h3);
   color: var(--text-primary);
+}
+
+.menu__card-trigger {
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+
+  // Растягиваю область клика кнопки на всю карточку
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+}
+
+.menu__card-trigger:focus-visible {
+  outline: none;
+
+  &::after {
+    outline: 2px solid var(--background-btn-moon);
+    border-radius: 40px;
+  }
 }
 
 .menu__card-description {
@@ -154,7 +207,7 @@
 }
 
 .menu__card-price {
-  margin: 0;
+  margin: auto 0 0;
   font-weight: 600;
   font-size: 24px;
   line-height: 125%;

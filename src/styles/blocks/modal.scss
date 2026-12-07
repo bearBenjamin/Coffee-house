@@ -26,12 +26,17 @@
 }
 
 .dialog__image-wrapper {
-  width: 310px;
-  height: 310px;
-  margin-bottom: auto;
+  display: none;
 
-  border-radius: 40px;
-  overflow: hidden;
+  @media (min-width: $tablet-width) {
+    display: block;
+    width: 310px;
+    height: 310px;
+    margin-bottom: auto;
+
+    border-radius: 40px;
+    overflow: hidden;
+  }
 }
 
 .dialog__image {
