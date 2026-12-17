@@ -98,12 +98,15 @@
 
 
 .menu__list-cards {
-  width: 100%;
-  max-width: 1360px;
-  max-height: 2144px;
   margin: 0 0 40px;
   padding: 0;
   list-style: none;
+}
+
+.menu__list-cards--active {
+  width: 100%;
+  max-width: 1360px;
+  max-height: 2144px;
 
   display: flex;
   flex-wrap: wrap;

@@ -3,9 +3,21 @@ extends /layouts/main.pug
 block init
   -
     var currentPage = 'menu'
+
   include /data/index-data.pug
   include /data/menu-data.pug
   include /components/mixin/picture.pug
+
+  mixin menuCard(item, category)
+    li.menu__card(data-category=category)
+      .menu__card-container
+        .menu__card-img-wrapper
+          +picture(item.name, item.ext, item.alt, item.size)(class="menu__card-img")
+        .menu__card-content-wrapper
+          h2.menu__card-title
+            button.menu__card-trigger(type="button")= item.title
+          p.menu__card-description= item.description
+          p.menu__card-price= item.price
 
 block content
   main(class=`main-${currentPage}`)
@@ -15,25 +27,23 @@ block content
         ul.menu__list-btn
           li.menu__item
             button.menu__btn.menu__btn--current.menu__btn--coffee(type="button") Coffee
-              span.visually-hidden Кнопка выбора кофейного меню
           li.menu__item
             button.menu__btn.menu__btn--tea(type="button") Tea
-              span.visually-hidden Кнопка выбора чайного меню
           li.menu__item
             button.menu__btn.menu__btn--dessert(type="button") Dessert
-              span.visually-hidden Кнопка выбора десертов
         //- Контейнер для карточек
-        ul.menu__list-cards
+        ul.menu__list-cards.menu__list-cards--active(role="tabpanel" data-panel="coffee" hidden)
           each item in menuCoffeDefolts
-            li.menu__card
-              .menu__card-container
-                .menu__card-img-wrapper
-                  +picture(item.name, item.ext, item.alt, item.size)(class="menu__card-img")
-                .menu__card-content-wrapper
-                  h2.menu__card-title
-                    button.menu__card-trigger(type="button")= item.title
-                  p.menu__card-description= item.description
-                  p.menu__card-price= item.price
+            +menuCard(item, 'coffee')
+
+        ul.menu__list-cards(role="tabpanel" data-panel="tea" hidden)
+          each item in menuTea
+            +menuCard(item, 'tea')
+
+        ul.menu__list-cards(role="tabpanel" data-panel="dessert" hidden)
+          each item in menuDessert
+            +menuCard(item, 'dessert')
+
         button.menu__reffresh(type="button")
           span.visually-hidden Кнопка обновить меню
 block modal
